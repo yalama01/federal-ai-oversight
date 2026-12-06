@@ -1,0 +1,217 @@
+{
+ "n_2024_impacting": 351,
+ "n_2025_high_impact": 445,
+ "n_2024_in_use": 269,
+ "n_2025_in_use": 250,
+ "ext_2024": {
+  "Blank": 179,
+  "Yes": 125,
+  "No": 47
+ },
+ "ext_2024_in_use": {
+  "Blank": 116,
+  "Yes": 114,
+  "No": 39
+ },
+ "stage_2025": {
+  "Deployed": 227,
+  "Pre-deployment": 140,
+  "Retired": 55,
+  "Pilot": 23
+ },
+ "agency_2025": {
+  "VA": 215,
+  "DOJ": 114,
+  "DHS": 55,
+  "DOE": 29,
+  "SSA": 9,
+  "NCUA": 5,
+  "TREAS": 4,
+  "USDA": 4,
+  "STATE": 3,
+  "EPA": 2,
+  "HHS": 2,
+  "DOL": 1,
+  "FDIC": 1,
+  "NASA": 1
+ },
+ "agency_2024": {
+  "VA": 145,
+  "DOJ": 124,
+  "DHS": 34,
+  "USAID": 17,
+  "SSA": 9,
+  "HHS": 4,
+  "USDA": 4,
+  "DOE": 3,
+  "DOL": 2,
+  "OPM": 2,
+  "TREAS": 2,
+  "EPA": 1,
+  "GSA": 1,
+  "HUD": 1,
+  "CFTC": 1,
+  "FDIC": 1
+ },
+ "answered_2025_in_use": 128,
+ "not_reported_2025_in_use": 122,
+ "not_reported_2025_in_use_by_agency": {
+  "VA": 101,
+  "DOJ": 7,
+  "DOE": 6,
+  "NCUA": 5,
+  "FDIC": 1,
+  "NASA": 1,
+  "STATE": 1
+ },
+ "appeal_2025_in_use": {
+  "Blank": 122,
+  "In progress": 78,
+  "Not applicable": 30,
+  "Yes": 16,
+  "No": 4
+ },
+ "all_yes_2025": 8,
+ "all_yes_2025_by_agency": {
+  "DHS": 6,
+  "SSA": 2
+ },
+ "any_in_progress_2025": 94,
+ "indep_reviewer_2025": {
+  "CAIO Review": 31,
+  "Internal Independent Review": 5,
+  "Oversight Board Review": 1
+ },
+ "indep_reviewer_2024": {
+  "Yes - by the CAIO": 19,
+  "TRUE": 10
+ },
+ "any_practice_answered_2024_in_use": 44,
+ "any_practice_answered_2024_in_use_by_agency": {
+  "DHS": 22,
+  "VA": 10,
+  "USAID": 5,
+  "DOE": 3,
+  "DOL": 1,
+  "GSA": 1,
+  "HUD": 1,
+  "USDA": 1
+ },
+ "human_involvement_2024_in_use": {
+  "No - Some individual decisions or actions require direct human oversight.": 37,
+  "Other - Immediate human intervention is not practicable; however, an appropriate fail-safe has been implemented.": 1
+ },
+ "appeal_2024_in_use": {
+  "Yes": 22,
+  "No - it is not operationally practical to offer this.": 11,
+  "Agency CAIO has waived this minimum practice and reported such waiver to OMB.": 1
+ },
+ "grade_described": {
+  "2024": {
+   "On paper": 268,
+   "Partly measurable": 1
+  },
+  "2025": {
+   "On paper": 250,
+   "Partly measurable": 0
+  }
+ },
+ "total_described_mean": {
+  "2024": 1.26,
+  "2025": 0.99
+ },
+ "total_described_max": {
+  "2024": 5,
+  "2025": 4
+ },
+ "grade_claimed": {
+  "2024": {
+   "On paper": 236,
+   "Partly measurable": 33
+  },
+  "2025": {
+   "On paper": 218,
+   "Partly measurable": 32
+  }
+ },
+ "total_claimed_mean": {
+  "2024": 1.92,
+  "2025": 1.75
+ },
+ "total_claimed_max": {
+  "2024": 10,
+  "2025": 8
+ },
+ "share_named_role_or_any_human": 0.43,
+ "share_override_explicit": 0.029,
+ "n_override_explicit": 15,
+ "share_case_any": 0.023,
+ "n_metrics_review": 4,
+ "n_recourse_text": 3,
+ "n_checks_text": 3,
+ "partly_claimed_by_agency": {
+  "2024 DHS": 17,
+  "2024 DOE": 3,
+  "2024 GSA": 1,
+  "2024 USAID": 2,
+  "2024 VA": 10,
+  "2025 DHS": 23,
+  "2025 DOL": 1,
+  "2025 SSA": 6,
+  "2025 STATE": 1,
+  "2025 USDA": 1
+ },
+ "impacts_answered_2025_in_use": 127,
+ "impacts_unique_2025_in_use": 43,
+ "impacts_top_2025": {
+  "text": "Consistent with Executive Orders and OMB guidance, the case owner relied on DOJ AI governance practices to evaluate impacts and risks.",
+  "n": 73,
+  "agency": [
+   "DOJ"
+  ]
+ },
+ "deferred_or_secret_2024_in_use": 12,
+ "va_fda_boilerplate": {
+  "2024": 58
+ },
+ "median_chars_text_in_use": {
+  "2024": 383.0,
+  "2025": 652.0
+ },
+ "linked": {
+  "pairs": 193,
+  "both_in_use": 125,
+  "by_agency": {
+   "VA": 52,
+   "DOJ": 45,
+   "DHS": 19,
+   "SSA": 6,
+   "DOL": 1,
+   "USDA": 1,
+   "FDIC": 1
+  },
+  "described_mean_24": 1.38,
+  "described_mean_25": 0.97,
+  "claimed_mean_24": 2.17,
+  "claimed_mean_25": 1.81,
+  "described_down": 47,
+  "described_up": 13,
+  "ext_yes": 88,
+  "ext_yes_stage25": {
+   "Deployed": 58,
+   "Retired": 24,
+   "Pre-deployment": 6
+  },
+  "ext_yes_appeal25": {
+   "Blank": 79,
+   "Not applicable": 5,
+   "Yes": 4
+  },
+  "ext_yes_by_agency": {
+   "VA": 78,
+   "SSA": 6,
+   "DHS": 3,
+   "FDIC": 1
+  }
+ }
+}

@@ -1,0 +1,8 @@
+measure,n,agreement,kappa,hand_mean,rule_mean
+who,50,0.8,0.62,0.58,0.46
+override,50,0.76,0.5,0.68,0.6
+case,50,0.9,0.0,0.1,0.0
+metrics,50,0.96,-0.02,0.02,0.02
+audits,50,0.9,0.39,0.1,0.08
+recourse,50,1.0,,0.0,0.0
+checks,50,1.0,,0.0,0.0

@@ -1,0 +1,53 @@
+agency_name,abbr,hi_cols_missing,missing_cols
+Department of Agriculture (USDA),USDA,0,
+Department of Commerce (DOC),DOC,9,hi_testing_conducted;hi_assessment_completed;hi_potential_impacts;hi_independent_review;hi_ongoing_monitoring;hi_training_established;hi_failsafe_presence;hi_appeal_process;hi_public_consultation
+Department of Education (ED),ED,9,hi_testing_conducted;hi_assessment_completed;hi_potential_impacts;hi_independent_review;hi_ongoing_monitoring;hi_training_established;hi_failsafe_presence;hi_appeal_process;hi_public_consultation
+Department of Energy (DOE),DOE,0,
+Department of Health and Human Services (HHS),HHS,0,
+Department of Homeland Security (DHS),DHS,0,
+Department of Housing and Urban Development (HUD),HUD,0,
+Department of Justice (DOJ),DOJ,0,
+Department of Labor (DOL),DOL,0,
+Department of State (STATE),STATE,0,
+Department of the Interior (DOI),DOI,0,
+Department of the Treasury (TREAS),TREAS,0,
+Department of Transportation (DOT),DOT,0,
+Department of Veterans Affairs (VA),VA,9,hi_testing_conducted;hi_assessment_completed;hi_potential_impacts;hi_independent_review;hi_ongoing_monitoring;hi_training_established;hi_failsafe_presence;hi_appeal_process;hi_public_consultation
+Environmental Protection Agency (EPA),EPA,0,
+General Services Administration (GSA),GSA,9,hi_testing_conducted;hi_assessment_completed;hi_potential_impacts;hi_independent_review;hi_ongoing_monitoring;hi_training_established;hi_failsafe_presence;hi_appeal_process;hi_public_consultation
+National Aeronautics and Space Administration (NASA),NASA,0,
+National Science Foundation (NSF),NSF,9,hi_testing_conducted;hi_assessment_completed;hi_potential_impacts;hi_independent_review;hi_ongoing_monitoring;hi_training_established;hi_failsafe_presence;hi_appeal_process;hi_public_consultation
+Nuclear Regulatory Commission (NRC),NRC,0,
+Office of Personnel Management (OPM),OPM,0,
+Small Business Administration (SBA),SBA,0,
+Social Security Administration (SSA),SSA,0,
+Committee for Purchase From People Who Are Blind or Severely Disabled (CPPBSD),CPPBSD,0,
+Commodity Futures Trading Commission (CFTC),CFTC,9,hi_testing_conducted;hi_assessment_completed;hi_potential_impacts;hi_independent_review;hi_ongoing_monitoring;hi_training_established;hi_failsafe_presence;hi_appeal_process;hi_public_consultation
+Consumer Financial Protection Bureau (CFPB),CFPB,0,
+Department of Veterans Affairs Office of Inspector General (VAOIG),VAOIG,0,
+Election Assistance Commission (EAC),EAC,0,
+Equal Employment Opportunity Commission (EEOC),EEOC,0,
+Export-Import Bank of the United States (EXIM),EXIM,0,
+Farm Credit Administration (FCA),FCA,0,
+Federal Communications Commission (FCC),FCC,0,
+Federal Deposit Insurance Corporation (FDIC),FDIC,9,hi_testing_conducted;hi_assessment_completed;hi_potential_impacts;hi_independent_review;hi_ongoing_monitoring;hi_training_established;hi_failsafe_presence;hi_appeal_process;hi_public_consultation
+Federal Energy Regulatory Commission (FERC),FERC,0,
+Federal Housing Finance Agency (FHFA),FHFA,0,
+Federal Maritime Commission (FMC),FMC,0,
+Federal Reserve Board (FRB),FRB,9,hi_testing_conducted;hi_assessment_completed;hi_potential_impacts;hi_independent_review;hi_ongoing_monitoring;hi_training_established;hi_failsafe_presence;hi_appeal_process;hi_public_consultation
+Federal Retirement Thrift Investment Board (FRTIB),FRTIB,0,
+Federal Trade Commission (FTC),FTC,0,
+Morris K. Udall and Stewart L. Udall Foundation (UDALL),UDALL,0,
+National Archives and Records Administration (NARA),NARA,0,
+National Credit Union Administration (NCUA),NCUA,0,
+National Endowment for the Arts (NEA),NEA,0,
+National Endowment for the Humanities (NEH),NEH,0,
+National Indian Gaming Commission (NIGC),NIGC,0,
+National Transportation Safety Board (NTSB),NTSB,9,hi_testing_conducted;hi_assessment_completed;hi_potential_impacts;hi_independent_review;hi_ongoing_monitoring;hi_training_established;hi_failsafe_presence;hi_appeal_process;hi_public_consultation
+Occupational Safety and Health Review Commission (OSHRC),OSHRC,0,
+Office of Special Counsel (OSC),OSC,0,
+Pension Benefit Guaranty Corporation (PBGC),PBGC,9,hi_testing_conducted;hi_assessment_completed;hi_potential_impacts;hi_independent_review;hi_ongoing_monitoring;hi_training_established;hi_failsafe_presence;hi_appeal_process;hi_public_consultation
+Securities and Exchange Commission (SEC),SEC,0,
+Surface Transportation Board (STB),STB,0,
+Tennessee Valley Authority (TVA),TVA,0,
+U.S. International Trade Commission (USITC),USITC,0,

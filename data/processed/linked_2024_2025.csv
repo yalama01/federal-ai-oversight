@@ -1,0 +1,194 @@
+row_24,row_25,agency,name_24,name_25,match,total_described_24,total_described_25,total_claimed_24,total_claimed_25,chars_24,chars_25,ext_24,stage_24,stage_25,appeal_25
+2024-0000,2025-0354,DHS,Babel,Babel,1.0,2,2,2,5,992,1471,Yes,Pilot,Deployed,Yes
+2024-0002,2025-0352,DHS,Advanced Analytics for X-ray Images (AAXI),Advanced Analytics for X-ray Images (AAXI),1.0,0,2,0,2,840,919,Blank,Pre-deployment,Pre-deployment,Blank
+2024-0003,2025-0353,DHS,Advance RPM Maintenance Operating Reporter (ARMOR),Advance RPM Maintenance Operating Reporter (ARMOR),1.0,0,0,0,0,532,756,Blank,Pre-deployment,Pre-deployment,Blank
+2024-0004,2025-0355,DHS,Passive Body Scanner,Passive Body Scanner,1.0,2,2,2,3,643,1167,Yes,Deployed,Deployed,Not applicable
+2024-0005,2025-0356,DHS,CBP Translate,CBP Translate,1.0,2,2,2,4,927,1172,Yes,Deployed,Deployed,Not applicable
+2024-0006,2025-0360,DHS,Supervised Traveler Identity Verification Services (Officer Initiated),Supervised Traveler Identity Verification Services (Officer Initiated),1.0,1,0,8,4,844,646,No,Deployed,Deployed,Not applicable
+2024-0007,2025-0361,DHS,Semi-Supervised Traveler Identity Verification Services (Traveler Initiated),Semi-Supervised Traveler Identity Verification Services (Traveler Initiated),1.0,1,0,8,4,845,630,No,Deployed,Deployed,Not applicable
+2024-0008,2025-0362,DHS,3rd Party Traveler Identity Verification Services,3rd Party Traveler Identity Verification Services,1.0,1,0,8,4,903,673,No,Deployed,Deployed,Not applicable
+2024-0009,2025-0364,DHS,Traveler Identity Verification Services (Vetting),Traveler Identity Verification Services (Vetting),1.0,2,1,8,5,872,918,No,Deployed,Deployed,Not applicable
+2024-0010,2025-0371,DHS,ERNIE,ERNIE,1.0,1,1,3,4,679,958,No,Deployed,Deployed,Not applicable
+2024-0012,2025-0372,DHS,Unified Processing/Mobile Intake,Unified Processing/Mobile Intake,1.0,2,1,8,4,718,737,No,Deployed,Deployed,Not applicable
+2024-0013,2025-0377,DHS,Hurricane Score,Hurricane Score,1.0,3,3,7,7,1683,2250,No,Deployed,Deployed,No
+2024-0014,2025-0387,DHS,ICE Mobile Check-in Application,ICE Mobile Check-in Application,1.0,4,0,7,0,1427,0,No,Deployed,Retired,Blank
+2024-0016,2025-0393,DHS,Low Probability of False Alarm (Low-Pfa) Algorithm for on-person screening.,Low Probability of False Alarm (Low-Pfa) Algorithm for on-person screening.,1.0,1,0,7,6,2221,938,No,Pilot,Deployed,Yes
+2024-0017,2025-0388,DHS,Automated Target Recognition (ATR) Developments for Standard Screening,Automated Target Recognition (ATR) Developments for Standard Screening,1.0,0,0,0,0,462,582,Blank,Pre-deployment,Pre-deployment,Blank
+2024-0018,2025-0389,DHS,Accessible Property Screening (APS) Checkpoint CT Prohibited Items (PI) Detection,Accessible Property Screening (APS) Checkpoint CT Prohibited Items (PI) Detection,1.0,2,4,2,4,1340,1924,Blank,Pre-deployment,Pre-deployment,Blank
+2024-0019,2025-0390,DHS,Walk-Through Metal Detector (WTMD) Alternative Automated Target Recognition (ATR) Developments,Walk-Through Metal Detector (WTMD) Alternative Automated Target Recognition (ATR) Developments,1.0,0,0,0,0,557,572,Blank,Pre-deployment,Pre-deployment,Blank
+2024-0020,2025-0391,DHS,Synthetic Data for Improved Automated Threat Recognition (ATR) in Checkpoint Screening,Synthetic data for improved Automated Threat Recognition (ATR) in checkpoint screening,1.0,1,1,1,1,549,697,Blank,Pre-deployment,Pre-deployment,Blank
+2024-0022,2025-0394,DHS,Credential Authentication Technology with Camera System (CAT-2) and AutoCAT (CAT-2 in an e-gate form factor),Credential Authentication Technology with Camera System (CAT-2) and AutoCAT (CAT-2 in an e-gate form factor),1.0,2,2,7,8,1079,1032,No,Deployed,Deployed,Yes
+2024-0023,2025-0395,DHS,PreCheck Touchless Identity Solution (TIS),PreCheck Touchless Identity Solution,0.957,4,3,8,7,1936,1130,No,Deployed,Deployed,Not applicable
+2024-0024,2025-0404,DHS,I-765 - USCIS Face Capture Mobile App,I-765 - USCIS Face Capture Mobile App,1.0,1,0,1,0,805,0,Blank,Pre-deployment,Retired,Blank
+2024-0026,2025-0401,DHS,Verification Match Model,Verification Match Model,1.0,2,2,2,6,537,1004,Blank,Pre-deployment,Deployed,Yes
+2024-0027,2025-0374,DHS,USCIS Consular Consolidated Database (CCD) Facial Recognition (FR) On Demand Report (VISA Only),Consular Consolidated Database (CCD) Facial Recognition (FR) On Demand Report (VISA Only),0.966,0,0,0,0,428,483,Blank,Deployed,Deployed,In progress
+2024-0029,2025-0399,DHS,Text Analytics Data Science Sentence Similarity Model,Text Analytics Data Science Sentence Similarity Model,1.0,3,3,8,8,1289,1597,No,Deployed,Deployed,Yes
+2024-0030,2025-0400,DHS,Automated Realtime Global Organization Specialist (ARGOS) for Company Registration Submissions to E-Verify,Automated Realtime Global Organization Specialist (ARGOS) for Company Registration Submissions to E-Verify,1.0,4,4,8,5,1655,1678,No,Deployed,Deployed,Not applicable
+2024-0031,2025-0402,DHS,I-765 - USCIS Facial Recognition through IDENT (1:1 Face Recognition/Validation),I-765 - USCIS Facial Recognition through IDENT (1:1 Face Recognition/Validation),1.0,3,1,7,7,1076,1081,No,Deployed,Deployed,Yes
+2024-0032,2025-0403,DHS,Person-Centric Identity Services Deduplication Model,Person-Centric Identity Services Deduplication Model,1.0,2,2,6,6,1527,1953,No,Deployed,Deployed,Not applicable
+2024-0033,2025-0405,DHS,Criminal Investigations (OBIM),Criminal Investigations (OBIM),1.0,1,1,7,6,1814,1804,No,Deployed,Deployed,Yes
+2024-0038,2025-0549,DOL,PII Redaction,PII Redaction,1.0,0,1,3,7,383,390,No,Deployed,Deployed,Yes
+2024-0048,2025-0567,SSA,Intelligent Medical Language Analysis Generation (IMAGEN),Intelligent Medical Language Analysis Generation (IMAGEN),1.0,1,2,1,5,427,959,Yes,Deployed,Deployed,Not applicable
+2024-0050,2025-0562,SSA,Pre-Effectuation Review / Targeted Denial Review Models,Pre-Effectuation Review (PER) / Targeted Denial Review (TDR) Models,0.94,2,2,2,7,201,614,Yes,Deployed,Deployed,Yes
+2024-0052,2025-0563,SSA,Continuing Disability Review Model,Continuing Disability Review Model,1.0,0,0,0,6,366,725,Yes,Deployed,Deployed,Yes
+2024-0053,2025-0564,SSA,Social Security Income Redetermination Model,Social Security Income (SSI) Redetermination Model,0.964,2,1,2,4,283,1175,Yes,Deployed,Deployed,Not applicable
+2024-0054,2025-0565,SSA,Proactive Triage and Analysis of Hearings (PATH),Proactive Triage and Analysis of Hearings (PATH),1.0,2,3,2,7,266,669,Yes,Deployed,Deployed,Not applicable
+2024-0055,2025-0569,SSA,Quick Disability Determinations Model,Quick Disability Determinations Model,1.0,1,1,1,6,398,1001,Yes,Deployed,Deployed,Yes
+2024-0076,2025-0580,USDA,Video Surveillance System,Video Surveillance System,1.0,1,1,5,5,454,560,No,Deployed,Deployed,Yes
+2024-0077,2025-0577,USDA,Cover Crop Mapping,Cover Crop Mapping,1.0,1,0,5,0,1129,518,No,Pre-deployment,Pre-deployment,Blank
+2024-0078,2025-0578,USDA,Planting Date Detection,Planting Date Detection,1.0,1,0,4,0,1448,634,No,Pre-deployment,Pre-deployment,Blank
+2024-0079,2025-0579,USDA,Acreage and Crop Type Validation,Acreage and Crop Type Validation,1.0,2,1,4,1,1490,442,No,Pre-deployment,Pre-deployment,Blank
+2024-0081,2025-0552,FDIC,Automatically-Scored Writing Assessment (AWA),Automatically-Scored Writing Assessment (AWA),1.0,0,0,0,0,401,546,Yes,Deployed,Deployed,Blank
+2024-0083,2025-0611,VA,Avigilon Camera/Search Function - OSSO,Avigilon Camera/Search Function - OSSO,1.0,0,1,0,1,185,829,Yes,Deployed,Deployed,Blank
+2024-0084,2025-0612,VA,SafePointe WDS - OSSO,SafePointe WDS - OSSO,1.0,0,0,0,0,205,0,Blank,Retired,Retired,Blank
+2024-0090,2025-0761,VA,Smart AI Bot Assistant,Smart AI Bot Assistant,1.0,3,0,3,0,2620,0,Blank,Pre-deployment,Retired,Blank
+2024-0092,2025-0631,VA,Parable 3D Wound Care Management System,Parable 3D Wound Care Management System,1.0,1,2,1,2,951,433,Yes,Deployed,Pre-deployment,Blank
+2024-0093,2025-0701,VA,GE Portable Critical Care Suite 2.x,GE Portable Critical Care Suite 2.x,1.0,2,2,2,2,190,531,Yes,Deployed,Deployed,Blank
+2024-0095,2025-0789,VA,ECG/EKG Machines- Interpretation of Results,ECG/EKG Machines- Interpretation of Results,1.0,2,0,2,0,411,0,Yes,Deployed,Retired,Blank
+2024-0096,2025-0607,VA,Appointment Comments Categorization,Appointment Comments Categorization,1.0,0,0,0,0,234,0,Blank,Pre-deployment,Retired,Blank
+2024-0097,2025-0795,VA,TeraRecon,TeraRecon,1.0,2,0,2,0,190,0,Yes,Deployed,Retired,Blank
+2024-0099,2025-0622,VA,Pension Optimization Initiative (POI),Pension Optimization Initiative (POI),1.0,0,0,0,0,1213,787,Yes,Deployed,Deployed,Blank
+2024-0103,2025-0678,VA,Beckam Coulter DxH 800,Beckman Coulter DxH 800,0.923,2,0,2,0,190,629,Yes,Deployed,Deployed,Blank
+2024-0104,2025-0624,VA,Roche Digital Pathology,Roche Digital Pathology,1.0,2,0,2,0,97,695,Yes,Pre-deployment,Pre-deployment,Blank
+2024-0105,2025-0759,VA,Activity recognition using wearable sensors for use in closed loop deep brain stimulation systems,Activity recognition using wearable sensors for use in closed loop deep brain stimulation systems,1.0,0,0,0,0,353,0,Blank,Pre-deployment,Retired,Blank
+2024-0106,2025-0760,VA,AgileMD eCART Clinical Deterioration Model,AgileMD eCART Clinical Deterioration Model,1.0,2,0,2,0,190,0,Yes,Deployed,Retired,Blank
+2024-0108,2025-0715,VA,Persyst 14 EEG Review And Analysis Software,Persyst 14 EEG Review and Analysis Software,1.0,1,1,1,1,501,555,Yes,Deployed,Deployed,Blank
+2024-0109,2025-0681,VA,Computer Aided Detection (CADe) of Neoplasia during Colonoscopy - -GI Genius-,Computer Aided Detection (CADe) of Neoplasia during Colonoscopy - “GI Genius”,1.0,3,2,8,2,3137,1864,No,Deployed,Deployed,Blank
+2024-0110,2025-0682,VA,TrueFidelity CT Deep Learning Image Reconstruction,TrueFidelity CT Deep Learning Image Reconstruction,1.0,0,0,0,0,28,188,Yes,Deployed,Deployed,Blank
+2024-0111,2025-0625,VA,Pangaea,Pangaea,1.0,1,0,1,0,241,261,Yes,Pre-deployment,Pre-deployment,Blank
+2024-0113,2025-0626,VA,Cogitativo,Cogitativo,1.0,0,0,0,0,205,145,Yes,Pre-deployment,Pre-deployment,Blank
+2024-0114,2025-0684,VA,iCAD ProFound AI,iCAD ProFound AI,1.0,2,2,2,2,190,1297,Yes,Deployed,Deployed,Blank
+2024-0116,2025-0762,VA,PsychCorpCenter,PsychCorpCenter,1.0,1,0,1,0,295,0,Blank,Pre-deployment,Retired,Blank
+2024-0117,2025-0763,VA,"Prostate Cancer, Genetic Risk, and Equitable Screening Study (ProGRESS) - Prostate Cancer Risk Prediction Model","Prostate Cancer, Genetic Risk, and Equitable Screening Study (ProGRESS) - Prostate Cancer Risk Prediction Model",1.0,2,0,2,0,1618,0,Blank,Pre-deployment,Retired,Blank
+2024-0118,2025-0606,VA,XtractOne,XtractOne,1.0,0,0,0,0,1422,0,Yes,Pre-deployment,Retired,Blank
+2024-0119,2025-0764,VA,Podimetrics,Podimetrics,1.0,2,0,2,0,855,0,Yes,Deployed,Retired,Blank
+2024-0124,2025-0627,VA,Pharmacy AI Managed Inventory System (PHAIMIS),Pharmacy AI Managed Inventory System (PHAIMIS),1.0,0,1,0,1,519,984,Blank,Pre-deployment,Pre-deployment,Blank
+2024-0125,2025-0628,VA,Silverberry Surgery Planning AI,Silverberry Surgery Planning AI,1.0,1,2,1,2,236,709,Yes,Pre-deployment,Pre-deployment,Blank
+2024-0126,2025-0765,VA,ICU CIS/ARK PDF Medical Entity and Clinical Scoring Extraction (PHI 3.5 LLM),ICU CIS/ARK PDF Medical Entity and Clinical Scoring Extraction (PHI 3.5 LLM),1.0,0,0,0,0,417,0,Blank,Pre-deployment,Retired,Blank
+2024-0127,2025-0766,VA,Multi-Modal Digital Image Exchange - AI (MDIE-AI),Multi-Modal Digital Image Exchange - AI (MDIE-AI),1.0,0,0,0,0,281,0,Blank,Pre-deployment,Retired,Blank
+2024-0128,2025-0689,VA,SOMATOM go.Up; SOMATOM go.Now; SOMATOM go.All; SOMATOM go.Top; SOMATOM go.Sim; SOMATOM go.Open Pro; SOMATOM X.cite; SOMATOM X.ceed,SOMATOM go.Up; SOMATOM go.Now; SOMATOM go.All; SOMATOM go.Top; SOMATOM go.Sim; SOMATOM go.Open Pro; SOMATOM,0.906,2,1,2,1,190,535,Yes,Deployed,Deployed,Blank
+2024-0129,2025-0691,VA,Vivid iq,Vivid iq,1.0,2,0,2,0,189,388,Yes,Deployed,Deployed,Blank
+2024-0131,2025-0619,VA,Payment Redirect Fraud (PRF) Model,Payment Redirect Fraud (PRF) Model,1.0,4,2,8,2,1192,522,No,Deployed,Deployed,Blank
+2024-0132,2025-0692,VA,"EchoPAC Software Only, EchoPAC Plug-In","EchoPAC Software Only, EchoPAC Plug-In",1.0,2,1,2,1,190,666,Yes,Deployed,Deployed,Blank
+2024-0134,2025-0768,VA,ECG system software,ECG System Software,1.0,1,0,1,0,143,0,Yes,Deployed,Retired,Blank
+2024-0136,2025-0693,VA,Densitas Density AI,Densitas Density AI,1.0,2,2,2,2,801,631,Yes,Deployed,Deployed,Blank
+2024-0138,2025-0694,VA,Riverain ClearRead CT,Riverain ClearRead CT,1.0,1,2,1,2,1075,731,Yes,Deployed,Deployed,Blank
+2024-0139,2025-0769,VA,Clinical Key | Elsevier,Clinical Key | Elsevier,1.0,0,0,0,0,192,0,Blank,Pre-deployment,Retired,Blank
+2024-0140,2025-0770,VA,ACS NSQIP Risk Score,ACS NSQIP Risk Score,1.0,2,0,2,0,160,0,Yes,Deployed,Retired,Blank
+2024-0141,2025-0771,VA,Avicenna LVO,Avicenna LVO,1.0,2,0,2,0,609,0,Yes,Pilot,Retired,Blank
+2024-0142,2025-0772,VA,Ysio Max,Ysio Max,1.0,2,0,2,0,190,0,Yes,Deployed,Retired,Blank
+2024-0143,2025-0695,VA,Transpara Breast Care,Transpara Breast Care,1.0,1,2,1,2,590,933,Yes,Pilot,Deployed,Blank
+2024-0144,2025-0696,VA,"XIDF-AWS801, Angio Workstation (Alphenix Workstation), V9.5","XIDF-AWS801, Angio Workstation (Alphenix Workstation), V9.5",1.0,2,0,2,0,190,587,Yes,Deployed,Deployed,Blank
+2024-0145,2025-0773,VA,X100HT with Slide Loader with Full Field Peripheral Blood Smear (PBS) Application,X100HT with Slide Loader with Full Field Peripheral Blood Smear (PBS) Application,1.0,2,0,2,0,190,0,Yes,Deployed,Retired,Blank
+2024-0146,2025-0774,VA,WRDensity by Whiterabbit.ai,WRDensity by Whiterabbit.ai,1.0,2,0,2,0,190,0,Yes,Deployed,Retired,Blank
+2024-0147,2025-0697,VA,Workflow Box,Workflow Box,1.0,2,1,2,1,190,1408,Yes,Deployed,Deployed,Blank
+2024-0148,2025-0775,VA,Withings Scan Monitor 2.0,Withings Scan Monitor 2.0,1.0,2,0,2,0,190,0,Yes,Deployed,Retired,Blank
+2024-0149,2025-0776,VA,WellDoc BlueStar,WellDoc BlueStar,1.0,2,0,2,0,190,0,Yes,Deployed,Retired,Blank
+2024-0150,2025-0623,VA,Electronic Virtual Assistant (e-VA),electronic Virtual Assistant (e-VA),1.0,2,0,2,0,2720,0,Yes,Deployed,Retired,Blank
+2024-0151,2025-0777,VA,WAVE Clinical Platform,WAVE Clinical Platform,1.0,2,0,2,0,190,0,Yes,Deployed,Retired,Blank
+2024-0152,2025-0778,VA,"VX1, VX1+","VX1, VX1+",1.0,2,0,2,0,190,0,Yes,Deployed,Retired,Blank
+2024-0154,2025-0698,VA,eCaremanager (Philips),eCaremanager (Philips),1.0,2,1,2,1,758,940,Yes,Deployed,Deployed,Blank
+2024-0155,2025-0779,VA,VUNO Med-DeepBrain,VUNO Med-DeepBrain,1.0,2,0,2,0,190,0,Yes,Deployed,Retired,Blank
+2024-0156,2025-0699,VA,"Voluson Expert 22, Voluson Expert 20, Voluson Expert 18","Voluson Expert 22, Voluson Expert 20, Voluson Expert 18",1.0,2,1,2,1,190,966,Yes,Deployed,Deployed,Blank
+2024-0157,2025-0780,VA,Volta AF-Xplorer,Volta AF-Xplorer,1.0,2,0,2,0,190,0,Yes,Deployed,Retired,Blank
+2024-0158,2025-0781,VA,Biotronik Home Monitoring System,Biotronik Home Monitoring System,1.0,3,0,3,0,1087,0,Blank,Pre-deployment,Retired,Blank
+2024-0159,2025-0700,VA,CareLink Home Monitoring,CareLink Home Monitoring,1.0,3,3,3,3,1058,946,Blank,Pre-deployment,Deployed,Blank
+2024-0163,2025-0704,VA,Vereos PET/CT,Vereos PET/CT,1.0,2,0,2,0,190,645,Yes,Deployed,Deployed,Blank
+2024-0166,2025-0707,VA,Velacur,Velacur,1.0,2,1,2,1,190,2114,Yes,Deployed,Deployed,Blank
+2024-0167,2025-0708,VA,Syngo Application Software,Syngo Application Software,1.0,2,0,2,0,190,374,Yes,Deployed,Deployed,Blank
+2024-0169,2025-0709,VA,Rapid AI,Rapid AI,1.0,2,2,2,2,190,813,Yes,Deployed,Deployed,Blank
+2024-0170,2025-0710,VA,"Spine Planning (2.0), Elements Spine Planning, Elements Planning Spine","Spine Planning (2.0), Elements Spine Planning, Elements Planning Spine",1.0,2,0,2,0,190,885,Yes,Deployed,Deployed,Blank
+2024-0173,2025-0711,VA,RayStation 11B,RayStation 11B,1.0,2,0,2,0,190,450,Yes,Deployed,Deployed,Blank
+2024-0174,2025-0712,VA,QLAB Advanced Quantification Software,QLAB Advanced Quantification Software,1.0,2,1,2,1,190,438,Yes,Deployed,Deployed,Blank
+2024-0179,2025-0716,VA,"OPTIS Mobile Next Imaging System, OPTIS Integrated Next Imaging System","OPTIS Mobile Next Imaging System, OPTIS Integrated Next Imaging System",1.0,2,1,2,1,190,745,Yes,Deployed,Deployed,Blank
+2024-0180,2025-0620,VA,Automated Decision Support,Automated Decision Support,1.0,0,3,0,3,1015,2055,Yes,Deployed,Deployed,Blank
+2024-0181,2025-0717,VA,O-arm O2 Imaging System,O-arm O2 Imaging System,1.0,2,0,2,0,190,736,Yes,Deployed,Deployed,Blank
+2024-0182,2025-0621,VA,Mail Automation Services,Mail Automation Services,1.0,0,0,0,0,799,1391,Yes,Deployed,Deployed,Blank
+2024-0183,2025-0718,VA,NeuroQuant,NeuroQuant,1.0,2,0,2,0,190,455,Yes,Deployed,Deployed,Blank
+2024-0185,2025-0719,VA,MAGNETOM Vida; MAGNETOM Lumina; MAGNETOM Aera; MAGNETOM Skyra; MAGNETOM Prisma; MAGNETOM Prisma fit,MAGNETOM Vida; MAGNETOM Lumina; MAGNETOM Aera; MAGNETOM Skyra; MAGNETOM Prisma; MAGNETOM Prisma fit,1.0,2,2,2,2,207,502,Yes,Deployed,Deployed,Blank
+2024-0186,2025-0720,VA,3D Quorum,3D Quorum,1.0,2,0,2,0,611,435,Yes,Deployed,Deployed,Blank
+2024-0188,2025-0783,VA,Intelligent 2D,Intelligent 2D,1.0,1,0,1,0,550,0,Yes,Deployed,Retired,Blank
+2024-0190,2025-0784,VA,Medical Imaging Auto-segmentation,Medical Imaging Auto-segmentation,1.0,0,0,0,0,291,0,Yes,Deployed,Retired,Blank
+2024-0191,2025-0723,VA,FFRangio,FFRangio,1.0,2,3,2,3,190,852,Yes,Deployed,Deployed,Blank
+2024-0192,2025-0724,VA,Quantra,Quantra,1.0,2,2,2,2,501,488,Yes,Deployed,Deployed,Blank
+2024-0193,2025-0785,VA,VSTOne - AI-Driven Patient Monitoring and Care Delivery,VSTOne – AI-Driven Patient Monitoring and Care Delivery,1.0,2,0,2,0,1592,0,Yes,Pre-deployment,Retired,Blank
+2024-0194,2025-0725,VA,"FastStroke, CT Perfusion 4D","FastStroke, CT Perfusion 4D",1.0,2,1,2,1,190,877,Yes,Deployed,Deployed,Blank
+2024-0195,2025-0638,VA,Koios,Koios,1.0,2,0,2,0,608,441,Yes,Pre-deployment,Pre-deployment,Blank
+2024-0197,2025-0726,VA,Discovery MI Gen2,Discovery MI Gen2,1.0,2,1,2,1,190,880,Yes,Deployed,Deployed,Blank
+2024-0198,2025-0727,VA,Genius AI,Genius AI,1.0,2,2,2,2,569,1544,Yes,Deployed,Deployed,Blank
+2024-0199,2025-0786,VA,Implementation of a Severe COVID-19 Risk Prediction Tool,Implementation of a Severe COVID-19 Risk Prediction Tool,1.0,1,0,1,0,1082,0,Blank,Pre-deployment,Retired,Blank
+2024-0200,2025-0787,VA,CVI42,CVI42,1.0,2,0,2,0,190,0,Yes,Deployed,Retired,Blank
+2024-0201,2025-0728,VA,CT CoPilot,CT CoPilot,1.0,2,0,2,0,190,743,Yes,Deployed,Deployed,Blank
+2024-0202,2025-0729,VA,"Cranial Navigation, Navigation Software Cranial, Navigation Software Craniofacial, Cranial EM System, Automatic Registration iMRI","Cranial Navigation, Navigation Software Cranial, Navigation Software Craniofacial, Cranial EM System, Automatic Registration iMRI",1.0,2,0,2,0,190,1447,Yes,Deployed,Deployed,Blank
+2024-0204,2025-0730,VA,CellaVision DM1200 with the body fluid application,CellaVision DM1200 with the body fluid application,1.0,2,2,2,2,190,465,Yes,Deployed,Deployed,Blank
+2024-0205,2025-0731,VA,Nediser reports QA,Nediser Reports QA,1.0,4,2,6,2,5780,1133,No,Deployed,Deployed,Blank
+2024-0206,2025-0732,VA,"CARTO 3 EP Navigation System Software V8.0 (FG-5400-00, FG-5400-00U)","CARTO 3 EP Navigation System Software V8.0 (FG-5400-00, FG-5400-00U)",1.0,2,0,2,0,190,581,Yes,Deployed,Deployed,Blank
+2024-0207,2025-0733,VA,Care Assessment Needs (CAN) Score,Care Assessment Needs (CAN) Score,1.0,4,2,8,2,610,386,No,Deployed,Deployed,Blank
+2024-0208,2025-0734,VA,Cartesion Prime (PCD-1000A/3) V10.15,Cartesion Prime (PCD-1000A/3) V10.15,1.0,2,1,2,1,190,518,Yes,Deployed,Deployed,Blank
+2024-0211,2025-0639,VA,Falls Prediction Tool,Fall Prediction Tool,0.973,1,0,1,0,405,525,Blank,Pre-deployment,Pre-deployment,Blank
+2024-0213,2025-0790,VA,Pact Act Co-Pay Exemption Prediction Tool,Pact Act Co-Pay Exemption Prediction Tool,1.0,1,0,1,0,405,0,Blank,Pre-deployment,Retired,Blank
+2024-0215,2025-0738,VA,"Brainlab Elements Image Fusion, Contouring (4.5);Image Fusion (4.5);Fibertracking (2.0);BOLD MRI Mapping (1.0);Image Fusion Angio (1.0)","Brainlab Elements Image Fusion, Contouring (4.5);Image Fusion (4.5);Fibertracking (2.0);BOLD MRI Mapping (1.0);Image Fusion Angio (1.0)",1.0,2,0,2,0,190,658,Yes,Deployed,Deployed,Blank
+2024-0216,2025-0739,VA,BioPlex 2200 ANA Screen with Medical Decision Support Software for Use with BioPlex 2200 Multi-Analyte Detection System,BioPlex 2200 ANA Screen with Medical Decision Support Software for Use with BioPlex 2200 Multi-Analyte Detection System,1.0,2,1,2,1,189,389,Yes,Deployed,Deployed,Blank
+2024-0218,2025-0741,VA,"Biograph Vision, Biograph MCT Family Of PET/CTs","Biograph Vision, Biograph MCT Family Of PET/CTs",1.0,2,0,2,0,190,391,Yes,Deployed,Deployed,Blank
+2024-0219,2025-0742,VA,AutoContour Model RADAC V3,AutoContour Model RADAC V3,1.0,2,1,2,1,190,292,Yes,Deployed,Deployed,Blank
+2024-0221,2025-0793,VA,aPROMISE X,aPROMISE X,1.0,2,0,2,0,190,0,Yes,Deployed,Retired,Blank
+2024-0222,2025-0743,VA,"Aplio i900, Aplio i800 and Aplio i700 Software V8.1 Diagnostic Ultrasound System","Aplio i900, Aplio i800 and Aplio i700 Software V8.1 Diagnostic Ultrasound System",1.0,2,0,2,0,190,1465,Yes,Deployed,Deployed,Blank
+2024-0223,2025-0744,VA,"Alignment System Cranial, Alignment Software Cranial, Cirq Alignment Software Cranial Biopsy, Cirq Alignment Software Cranial sEEG, Varioguide Alignment Software Cranial","Alignment System Cranial, Alignment Software Cranial, Cirq Alignment Software Cranial Biopsy, Cirq Alignment Software Cranial sEEG, Varioguide Alignment Software Cranial",1.0,2,1,2,1,190,580,Yes,Deployed,Deployed,Blank
+2024-0224,2025-0794,VA,Dental - Dentsply Sirona CERE,Dental - Dentsply Sirona CERE,1.0,0,0,0,0,129,0,Yes,Deployed,Retired,Blank
+2024-0225,2025-0745,VA,"Acumen Hypotension Prediction Index - EV1000 Clinical Platform, Acumen Hypotension Prediction Index - Hemosphere Advanced Monitoring Platform, Acumen Hypotension Prediction Index, Hemosphere Advanced Monitoring Platform - Pressure","Acumen Hypotension Prediction Index - EV1000 Clinical Platform, Acumen Hypotension Prediction Index - Hemosphere Advanced Monitoring Platform, Acumen Hypotension Prediction Index, Hemosphere Advanced Monitoring Platform - Pressure",1.0,2,0,2,0,190,779,Yes,Deployed,Deployed,Blank
+2024-0229,2025-0437,DOJ,Axon FUSUS (via HIDTA partners),Axon FUSUS (via HIDTA partners),1.0,0,0,0,0,739,848,Blank,Deployed,Deployed,In progress
+2024-0231,2025-0438,DOJ,CellHawk (via HIDTA partners),Cell Hawk (via HIDTA partners),1.0,0,0,0,0,555,664,Blank,Deployed,Deployed,In progress
+2024-0232,2025-0439,DOJ,Coinbase,Coinbase,1.0,1,0,1,0,744,0,Blank,Deployed,Retired,Blank
+2024-0235,2025-0441,DOJ,FINDER,FINDER,1.0,1,1,1,1,779,882,Blank,Deployed,Deployed,In progress
+2024-0236,2025-0442,DOJ,First Two,First Two,1.0,1,1,1,1,770,888,Blank,Deployed,Deployed,In progress
+2024-0238,2025-0443,DOJ,LexisNexis Babel Street,LexisNexis Babel Street,1.0,0,0,0,0,849,0,Blank,Deployed,Retired,Blank
+2024-0242,2025-0444,DOJ,Operational Planning Analytics Risk Management Solution (OPARMS),Operational Planning Analytics Risk Management Solution (OPARMS),1.0,1,1,1,1,1121,894,Blank,Pre-deployment,Pre-deployment,Blank
+2024-0243,2025-0445,DOJ,Palantir (via access to external state LE system),Palantir (via access to external state LE system),1.0,0,0,0,0,960,1075,Blank,Deployed,Deployed,In progress
+2024-0244,2025-0446,DOJ,ShotSpotter (via access to external state/local systems),ShotSpotter (via access to external state/local systems),1.0,0,0,0,0,367,425,Blank,Deployed,Deployed,In progress
+2024-0250,2025-0447,DOJ,Whooster,Whooster,1.0,0,0,0,0,686,834,Blank,Deployed,Deployed,In progress
+2024-0252,2025-0449,DOJ,ELSAG - Leonardo (via HIDTA partners),ELSAG/Leonardo (via HIDTA partners),1.0,1,1,1,1,560,673,Blank,Deployed,Deployed,In progress
+2024-0254,2025-0450,DOJ,Thomson Reuters - Vigilant Vehicle Manager,Thomson Reuters Vigilant Vehicle Manager,1.0,1,1,1,1,954,1067,Blank,Deployed,Deployed,In progress
+2024-0256,2025-0460,DOJ,Thomson Reuters CLEAR - License Plate Recognition,Thomson Reuters CLEAR - License Plate Recognition,1.0,1,1,1,1,460,569,Blank,Deployed,Deployed,In progress
+2024-0258,2025-0461,DOJ,Veritone,Veritone,1.0,3,3,3,3,201,491,Blank,Deployed,Deployed,In progress
+2024-0259,2025-0463,DOJ,Cloudflare Turnstile,Cloudflare Turnstile,1.0,0,0,0,0,428,477,Blank,Deployed,Deployed,In progress
+2024-0266,2025-0469,DOJ,Friction Ridge Print Comparisons,Friction Ridge Print Comparisons,1.0,1,3,1,3,427,404,Blank,Pre-deployment,Pilot,Blank
+2024-0267,2025-0470,DOJ,Body Worn Camera (BWC) Audio-Video Software AI Tools,Body Worn Camera (BWC) Audio-Video Software AI Tools,1.0,2,0,2,0,806,0,Blank,Deployed,Retired,Blank
+2024-0280,2025-0473,DOJ,Data & Analytics: Gunshot Detection System,Data & Analytics: Gunshot Detection System,1.0,1,0,1,0,387,425,Blank,Deployed,Deployed,In progress
+2024-0284,2025-0483,DOJ,Digital Forensics,Digital Forensics,1.0,0,0,0,0,288,635,Blank,Deployed,Deployed,In progress
+2024-0285,2025-0491,DOJ,Critical Mention,Critical Mention,1.0,1,0,1,0,286,246,Blank,Deployed,Deployed,In progress
+2024-0287,2025-0493,DOJ,Flashpoint Ignite,Flashpoint Ignite,1.0,1,0,1,0,254,0,Blank,Deployed,Retired,Blank
+2024-0288,2025-0494,DOJ,Veriato - Insider Threat Management and User Activity Monitoring,Insider Threat Management and User Activity Monitoring,0.932,0,0,0,0,238,486,Blank,Deployed,Deployed,In progress
+2024-0292,2025-0500,DOJ,License Plate Reader 1,License Plate Reader 1,1.0,1,1,1,1,219,313,Blank,Deployed,Deployed,In progress
+2024-0298,2025-0504,DOJ,Next Generation Identification (NGI),Next Generation Identification,0.949,1,1,1,1,260,413,Blank,Deployed,Deployed,In progress
+2024-0303,2025-0507,DOJ,ASCVD (Atherosclerotic Cardiovascular Disease) Risk Estimator,ASCVD (Atherosclerotic Cardiovascular Disease) Risk Estimator,1.0,0,0,0,0,465,574,Blank,Pre-deployment,Deployed,In progress
+2024-0304,2025-0508,DOJ,Automated Medication Dispensing Cabinet (Pyxis),Automated Medication Dispensing Cabinet,0.935,1,1,1,1,323,391,Blank,Deployed,Deployed,In progress
+2024-0305,2025-0509,DOJ,BRAVO Classification,BRAVO Classification,1.0,0,0,0,0,430,553,Blank,Deployed,Deployed,In progress
+2024-0306,2025-0510,DOJ,Building Automation Systems,Building Automation Systems,1.0,0,0,0,0,242,372,Blank,Deployed,Deployed,In progress
+2024-0307,2025-0511,DOJ,Community Treatment Pipeline Screening,Community Treatment Pipeline Screening,1.0,0,0,0,0,460,542,Blank,Deployed,Deployed,In progress
+2024-0310,2025-0512,DOJ,InterQual,InterQual,1.0,3,0,3,0,272,0,Blank,Deployed,Retired,Blank
+2024-0311,2025-0513,DOJ,Medical Claims Adjudication,Medical Claims Adjudication,1.0,2,2,2,2,325,446,Blank,Pilot,Deployed,In progress
+2024-0312,2025-0514,DOJ,Medical Designations Calculator,Medical Designations Calculator,1.0,0,0,0,0,217,312,Blank,Deployed,Deployed,In progress
+2024-0313,2025-0515,DOJ,NLETs Arrest Classification,NLETs Arrest Classification,1.0,0,0,0,0,216,314,Blank,Deployed,Deployed,In progress
+2024-0315,2025-0536,DOJ,Prisoner Assessment Tool Targeting Estimated Risk and Needs (PATTERN),Prisoner Assessment Tool Targeting Estimated Risk and Needs (PATTERN),1.0,0,0,0,0,230,390,Blank,Deployed,Deployed,In progress
+2024-0316,2025-0516,DOJ,Psychological Test Interpretation - Pearson Assessments,Psychological Test Interpretation - Pearson Assessments,1.0,1,1,1,1,164,278,Blank,Deployed,Deployed,In progress
+2024-0317,2025-0517,DOJ,Static-99 Sex Offender Data System (SODS),Static-99 Sex Offender Data System (SODS),1.0,2,2,2,2,419,528,Blank,Deployed,Deployed,In progress
+2024-0318,2025-0518,DOJ,The R Project for Statistical Computing,The R Project for Statistical Computing,1.0,1,0,1,0,336,0,Blank,Deployed,Retired,Blank
+2024-0319,2025-0519,DOJ,"TruNarc, Smiths Detection","TruNarc, Smith Detection",0.977,1,1,1,1,176,327,Blank,Deployed,Deployed,In progress
+2024-0320,2025-0520,DOJ,Trunet Systems,Trunet Systems,1.0,0,0,0,0,292,412,Blank,Deployed,Deployed,In progress
+2024-0321,2025-0521,DOJ,Truview,Truview,1.0,1,1,1,1,312,451,Blank,Deployed,Deployed,In progress
+2024-0322,2025-0522,DOJ,UAS Threat Detector,UAS Threat Detector,1.0,0,0,0,0,549,684,Blank,Deployed,Deployed,In progress
+2024-0323,2025-0523,DOJ,UpToDate,UpToDate,1.0,1,1,1,1,348,458,Blank,Deployed,Deployed,In progress
+2024-0324,2025-0461,DOJ,Veritone,Veritone,1.0,2,3,2,3,835,491,Blank,Deployed,Deployed,In progress
+2024-0325,2025-0525,DOJ,Perimeter Detection Fence,Perimeter Detection Fence (FLIR),0.92,0,0,0,0,208,0,Blank,Deployed,Retired,Blank
+2024-0326,2025-0461,DOJ,Veritone,Veritone,1.0,1,3,1,3,1017,491,Blank,Deployed,Deployed,In progress
+2024-0328,2025-0535,DOJ,Nlets Nationwide License Plate Reader Pointer Index,Nlets Nationwide License Plate Reader Pointer Index,1.0,1,1,1,1,650,659,Blank,Deployed,Deployed,In progress
+2024-0331,2025-0536,DOJ,Prisoner Assessment Tool Targeting Estimated Risk and Needs (PATTERN),Prisoner Assessment Tool Targeting Estimated Risk and Needs (PATTERN),1.0,1,0,1,0,478,390,Blank,Deployed,Deployed,In progress
+2024-0332,2025-0452,DOJ,Veritone Illuminate,Veritone Illuminate,1.0,1,2,1,2,846,904,Blank,Deployed,Deployed,In progress
+2024-0333,2025-0537,DOJ,Lexis Nexis (People Search),Lexis Nexis (People Search),1.0,0,0,0,0,206,399,Blank,Deployed,Deployed,In progress
+2024-0335,2025-0538,DOJ,Pacer Search,Pacer Search,1.0,0,0,0,0,240,262,Blank,Deployed,Deployed,In progress
+2024-0337,2025-0539,DOJ,Westlaw (People Search),Westlaw (People Search),1.0,0,0,0,0,206,399,Blank,Deployed,Deployed,In progress
+2024-0340,2025-0542,DOJ,Axon Video Retention Solution (VRS) - object recognition and redaction,Axon Video Retention Solution (VRS) - object recognition and redaction,1.0,1,2,1,2,355,1048,Blank,Deployed,Deployed,In progress
+2024-0342,2025-0436,DOJ,Unmanned Aerial Systems (UAS),Unmanned Aerial Systems (UAS),1.0,0,0,0,0,269,809,Blank,Deployed,Deployed,In progress
+2024-0343,2025-0544,DOJ,Video Transcription Tool,Video Transcription Tool,1.0,0,0,0,0,267,376,Blank,Deployed,Deployed,In progress
+2024-0344,2025-0545,DOJ,Axon Video Retention Solution (VRS) - Transcription,Axon Video Retention Solution (VRS) - Transcription,1.0,0,2,0,2,534,905,Blank,Deployed,Deployed,In progress
+2024-0347,2025-0548,DOJ,Language Weaver,Language Weaver,1.0,0,0,0,0,207,0,Blank,Deployed,Retired,Blank
